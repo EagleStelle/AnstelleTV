@@ -5,14 +5,14 @@ compileSdk = "37"
 targetSdk = "37"
 
 # Build
-agp = "9.5.1"
-kotlin = "2.4.21"
-ksp = "2.3.14"
+agp = "9.5.3"
+kotlin = "2.5.0"
+ksp = "2.3.15"
 desugar = "2.1.5"
 
 # AndroidX
 activityCompose = "1.13.0"
-composeBom = "2026.09.00"
+composeBom = "2026.12.00"
 # material-icons-extended is no longer part of new Compose releases; 1.7.8 is the last published version.
 composeMaterialIcons = "1.7.8"
 coreKtx = "1.19.1"
@@ -37,11 +37,11 @@ jellyfinFfmpeg = "1.9.0+1"
 libassAndroid = "0.5.1"
 
 # Libraries
-hilt = "2.60.1"
+hilt = "2.61"
 jellyfinSdk = "1.9.4"
-ktor = "3.6.1"
+ktor = "3.6.2"
 okhttp = "5.5.1"
-coil = "3.6.3"
+coil = "3.7.0"
 kotlinxSerialization = "1.13.0"
 kotlinxCoroutines = "1.11.0"
 javaxInject = "1"
@@ -50,7 +50,7 @@ kxml2 = "2.3.0"
 
 # Testing
 junit = "4.13.2"
-mockito = "5.24.0"
+mockito = "5.25.0"
 # The Jellyfin SDK logs through kotlin-logging, which needs SLF4J on the plain JVM (unit tests).
 slf4j = "2.0.20"
 
